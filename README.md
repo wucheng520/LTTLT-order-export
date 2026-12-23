@@ -15,8 +15,8 @@
 **简体中文**
 
 [![Release](https://img.shields.io/github/v/release/907609732/lingtu-order-export?color=0071e3&label=Release)](https://github.com/907609732/lingtu-order-export/releases/latest)
-[![Windows build](https://github.com/907609732/lingtu-order-export/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/907609732/lingtu-order-export/actions/workflows/build.yml)
-[![Gitee sync](https://github.com/907609732/lingtu-order-export/actions/workflows/sync-gitee.yml/badge.svg?branch=master)](https://github.com/907609732/lingtu-order-export/actions/workflows/sync-gitee.yml)
+[![Windows build](https://github.com/907609732/lingtu-order-export/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/907609732/lingtu-order-export/actions/workflows/build.yml)
+[![Gitee sync](https://github.com/907609732/lingtu-order-export/actions/workflows/sync-gitee.yml/badge.svg?branch=main)](https://github.com/907609732/lingtu-order-export/actions/workflows/sync-gitee.yml)
 ![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4)
 ![Export](https://img.shields.io/badge/Export-Excel%20%2F%20CSV-16803C)
 
@@ -44,7 +44,7 @@ codex mcp get lingtu-order-export
 | Logo | 项目与用途 |
 | :---: | :--- |
 | <a href="https://github.com/907609732/lingtu-recorder"><img src="https://raw.githubusercontent.com/907609732/lingtu-recorder/main/docs/assets/logo.png" width="96" height="96" alt="灵兔拆包智录 Logo"></a> | **[灵兔拆包智录](https://github.com/907609732/lingtu-recorder)**<br>物流溯源与过程取证：按单号查拆包/打包录像、照片和异常备注。 |
-| <a href="https://github.com/907609732/lingtu-order-export"><img src="https://raw.githubusercontent.com/907609732/lingtu-order-export/master/build/icon.png" width="96" height="96" alt="电商平台采购订单导出 Logo"></a> | **[本项目：电商平台采购订单导出](https://github.com/907609732/lingtu-order-export)**<br>支持淘宝、拼多多、闲鱼、京东等电商平台采购订单导出。 |
+| <a href="https://github.com/907609732/lingtu-order-export"><img src="https://raw.githubusercontent.com/907609732/lingtu-order-export/main/build/icon.png" width="96" height="96" alt="电商平台采购订单导出 Logo"></a> | **[本项目：电商平台采购订单导出](https://github.com/907609732/lingtu-order-export)**<br>支持淘宝、拼多多、闲鱼、京东等电商平台采购订单导出。 |
 | <a href="https://github.com/907609732/LTTLT-AI-Customer-Service"><img src="https://raw.githubusercontent.com/907609732/LTTLT-AI-Customer-Service/main/src/UI/images/lingtu-ai-icon.png" width="96" height="96" alt="灵兔 AI 电商客服 Logo"></a> | **[灵兔 AI 电商客服](https://github.com/907609732/LTTLT-AI-Customer-Service)**<br>售后协同：管理店铺与商品知识，辅助处理咨询和售后回复。 |
 
 各应用独立安装、分别保存数据；可按单号核对采购与包裹记录，目前不自动互传订单、录像或客服数据。

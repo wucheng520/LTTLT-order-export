@@ -8,3 +8,4 @@ release/
 .workbuddy/
 *.log
 server/.wrangler/
+.local/

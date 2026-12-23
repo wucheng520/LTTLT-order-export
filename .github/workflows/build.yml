@@ -1,9 +1,9 @@
 name: Build Windows
 on:
   push:
-    branches: ['master', 'codex/rename-procurement-export', 'codex/in-app-updates-20261114', 'codex/local-ai-api-20261116']
+    branches: ['main', 'trunk']
   pull_request:
-    branches: ['master']
+    branches: ['main', 'trunk']
   workflow_dispatch:
 permissions:
   contents: read

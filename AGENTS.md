@@ -22,3 +22,9 @@
 
 - 凭据、SSH 私钥、本机账号数据、订单、生成的运行时文件。
 - `server/.wrangler/`、`.research/`、`.test-output/`、`node_modules/`、`out/`、`release/` 已在 `.gitignore` 中，不要用 `-f` 强加。
+
+## 分支协作
+
+- `trunk` 用于日常开发和集成。提交推送到 `trunk` 后由 Windows 构建工作流验证。
+- `main` 是默认分支。通过 `trunk → main` 的 PR 审查并合入已验证的改动。
+- 同步 `main` 到 `trunk` 时保留提交历史。正式发布继续使用仓库现有的发布工作流。
